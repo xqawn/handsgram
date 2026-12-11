@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<meta name="theme-color" content="#17212b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Handsgram</title>
+<link rel="stylesheet" href="/static/style.css?v=1.0">
+</head>
+<body>
+<section id="authView" class="auth hidden"></section>
+
+<section id="appView" class="app hidden">
+  <aside class="sidebar">
+    <div class="side-head">
+      <button id="menuBtn" class="icon-btn" title="Меню" type="button"></button>
+      <div class="search"><span id="searchIco" class="s-ic"></span><input id="userSearch" placeholder="Поиск" autocomplete="off"><button id="searchClear" class="search-clear hidden" type="button" title="Очистить"></button></div>
+    </div>
+    <div id="folders" class="folders"></div>
+    <div id="chatList" class="chat-list"></div>
+    <div id="listEmpty" class="list-empty hidden"><strong>Пока нет диалогов</strong><small>Найдите человека по имени пользователя или создайте группу кнопкой внизу.</small></div>
+    <div id="searchResults" class="search-results hidden"></div>
+    <button id="fab" class="fab" type="button" title="Написать"></button>
+  </aside>
+
+  <main class="main">
+    <div id="emptyState" class="welcome"><div class="welcome-badge">Выберите чат, чтобы начать переписку</div></div>
+    <section id="chatView" class="chat hidden">
+      <header id="chatHeader" class="chat-header"></header>
+      <div id="chatSearch" class="chat-search hidden"></div>
+      <div id="searchPop" class="search-pop hidden"></div>
+      <div id="pinBar" class="pin-bar hidden"></div>
+      <div class="msgwrap">
+        <div id="messages" class="messages"><div class="spacer"></div></div>
+        <button id="toBottom" class="to-bottom hidden" type="button" title="Вниз"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg><b id="toBottomCount" class="hidden"></b></button>
+      </div>
+      <div id="composerBar" class="composer-bar hidden"></div>
+      <form id="composer" class="composer"></form>
+      <div id="emojiPanel" class="emoji-panel hidden"></div>
+    </section>
+  </main>
+</section>
+
+<div id="modal" class="modal hidden"></div>
+<div id="ctx" class="ctx hidden"></div>
+<div id="lightbox" class="lightbox hidden"></div>
+<div id="toast" class="toast"></div>
+<script src="/static/app.js?v=1.0"></script>
+</body>
+</html>
